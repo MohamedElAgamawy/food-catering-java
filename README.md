@@ -22,4 +22,14 @@ mvn test
 java -cp target/classes catering.Main
 ```
 
-The rewrite was made with AI assistance.
+## The web version
+
+`web/` holds the page you can try online, in React and TypeScript. It has the same menu and rules, and a receipt that prints while you order. With Node.js 24 or newer:
+
+```
+cd web
+npm install
+npm run dev
+```
+
+The rewrite and the web version were made with AI assistance. The photos are from StockSnap (CC0).

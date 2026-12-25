@@ -22,7 +22,7 @@ public final class Menu {
             new FoodItem("Mango juice", "drink", 128, 20, 1),
             new FoodItem("Red Bull", "drink", 45, 30, 1),
             new FoodItem("Coffee", "drink", 0, 12, 1),
-            new FoodItem("Water", "drink", 30, 7, 4));
+            new FoodItem("Water", "drink", 0, 7, 4));
 
     private Menu() {
     }
